@@ -45,6 +45,7 @@ Please email me your resume and transcript if you are interested in solving prob
 
 
 ## News
+- (Dec 2026) Our paper on counterfactual imitation learning has been accepted at **AAAI 2027**. Congratulations to Yeahoon and Yesong!
 - (Oct 2026) Our project on reliable causal effect estimation from complex data has been selected for **Anthropic’s AI for Science program**. <img src="/assets/claude-logo.png" alt="Claude" width="14" height="14" style="display:inline-block;vertical-align:-2px;" />
 - (Sep 2026) Our paper on uncertainty decomposition in conformal prediction has been accepted at **NeurIPS 2026**. Congratulations to Sangyeon, Minyoung, Jungsoo, and Sujeong!
 - (Sep 2026) Yesong and Yeahoon's paper on event-time regression discontinuity for biomedical data is accepted at the **American Journal of Epidemiology**! Joint work with Profs. Minjung Kho and Seunggeun Lee.

@@ -156,6 +156,13 @@ Chanhui Lee, Juhyeon Kim, Yongjun Jeong, Juhyun Lyu, Junghee Kim, Sangmin Lee, S
 \* for joint first authorship or corresponding author
 
 <div style="margin-top: 1.25em;"></div>
+#### 2027
+
+<span class="pub-tag tag-dm">DM</span> Causal Imitation Learning under Realizable Counterfactual Actions<br>
+Yeahoon Kwon, Yesong Choe, **Sanghack Lee**<br>
+AAAI 2027 <span style="font-size:16px;color:gray;">(to appear)</span><br>
+
+<div style="margin-top: 1.25em;"></div>
 #### 2026
 
 <span class="pub-tag tag-ml">ML</span> Decomposing Conformal Uncertainty: Calibration- and Instance-Driven Feature Attribution \[<a href="https://github.com/snu-causality-lab/open-causal-science/blob/b7a68c2528397e69b8c7d40ab5a42609b28f908f/docs/papers/cho-et-al-2026-conformal-shapley.md#two-game-decomposition" aria-label="Lean proofs for selected Conformal Uncertainty results" title="Lean proofs of Theorem 1 and finite attribution identities"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
