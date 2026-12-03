@@ -45,6 +45,7 @@ Please email me your resume and transcript if you are interested in solving prob
 
 
 ## News
+- (Dec 2026) Congratulations to Min Woo Park on successfully defending his Ph.D. dissertation! His research on causal bandits has advanced the theory of causal decision-making. I look forward to his future contributions to the field, both theoretical and practical.
 - (Dec 2026) Our paper on counterfactual imitation learning has been accepted at **AAAI 2027**. Congratulations to Yeahoon and Yesong!
 - (Oct 2026) Our project on reliable causal effect estimation from complex data has been selected for **Anthropic’s AI for Science program**. <img src="/assets/claude-logo.png" alt="Claude" width="14" height="14" style="display:inline-block;vertical-align:-2px;" />
 - (Sep 2026) Our paper on uncertainty decomposition in conformal prediction has been accepted at **NeurIPS 2026**. Congratulations to Sangyeon, Minyoung, Jungsoo, and Sujeong!
