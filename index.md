@@ -8,9 +8,14 @@ exclude: true
   <img src="assets/sanghack2023-face.png" class="profile-pic"/>
   <div id="aboutme" float="right">
 <p style="margin-bottom:3mm;">
-I am an Associate Professor leading the Causality Lab <img src="/assets/logo_2023.png" height="16" style="vertical-align: baseline"/> at Seoul National University, where we explore how causal reasoning can make machine learning systems more reliable, interpretable, and useful in the real world. Our research spans from theoretical foundations of causal discovery to practical applications in health, finance, and large-scale AI systems.
+I am an Associate Professor in the Graduate School of Data Science at Seoul National University, where I lead the Causality Lab <img src="/assets/logo_2023.png" height="16" style="vertical-align: baseline"/>.
+We explore how causal reasoning can make machine learning systems more reliable, interpretable, and useful in the real world. Our research spans from theoretical foundations of causal discovery to practical applications in health, finance, and large-scale AI systems.
 We are always looking for motivated students who are curious about how why-questions can drive the next generation of intelligent systems.
-
+</p>
+<p style="margin-bottom:3mm;">
+I also direct the Applied Disciplines Program and the Center for Innovative Digital Education at SNU College.
+</p>
+<p style="margin-bottom:3mm;">
 [<a href="/assets/cv.pdf">CV</a>]
 </p>
 <!--	I am an <b>Associate Professor</b> in the <a href="https://gsds.snu.ac.kr">Graduate School of Data Science</a> at <a href="https://www.snu.ac.kr">Seoul National University</a>, directing Causality Lab <img src="/assets/logo_2023.png" height="16" style="vertical-align: baseline"/>. Prior to joining Seoul National University, 
@@ -52,16 +57,16 @@ Please email me your resume and transcript if you are interested in solving prob
 - (Sep 2026) Yesong and Yeahoon's paper on event-time regression discontinuity for biomedical data is accepted at the **American Journal of Epidemiology**! Joint work with Profs. Minjung Kho and Seunggeun Lee.
 - (Jun 2026) Seven papers accepted at **UAI 2026**, covering causal inference, discovery, decision-making, and representation learning. Wonderful effort by my students and collaborators — congratulations to all!
 - (Jan 2026) Min Woo's paper on Counterfactual Bandit is accepted at **ICLR** 2026!
+
+<details markdown="1">
+<summary style="cursor: pointer; color: #828282;">more…</summary>
+
 - (Nov 2025) Prof. Lee is recognized as a Top Area Chair (top 10% of Area Chairs) at **NeurIPS**.
 - (Nov 2025) Hyeonji's paper on mitigating bias in RLHF is accepted at **AAAI**.
 - (Sep 2025) Two papers on Structural Causal Bandits are accepted at **NeurIPS**.
 - (Aug 2025) Yesong was awarded the NRF Ph.D. fellowship.
 - (Apr 2025) We’re excited to host research talks by Julius von Kügelgen and Junhyung Park from ETH Zurich!
 - (Feb 2025) Dong Kyu's paper on single source domain generalization is accepted at CVPR 2025!
-
-<details markdown="1">
-<summary style="cursor: pointer; color: #828282;">more…</summary>
-
 - (Nov 2024) Jonghwan and Jeongsup won **first prize** at DATA AI competition (by KISTI)
 - (Nov 2024) Our paper on IV representation learning won a **Best Paper Award** at 2024 Fall Conference of Korean AI Association
 - (Oct 2024) Two NeurIPS workshop papers are accepted.
@@ -77,24 +82,14 @@ Please email me your resume and transcript if you are interested in solving prob
 <p style="margin-bottom:1.25cm;"></p>
 ## Academic Activities
 
-Program Committee/Reviewed for 
-
-- 2027 AAAI <span style="font-size:16px;color:SteelBlue;">(_Senior Program Committee_)</span>, AISTATS, ICLR <span style="font-size:16px;color:SteelBlue;">(_Area Chair_)</span>, ICML <span style="font-size:16px;color:SteelBlue;">(_Senior Area Chair_)</span>
-- 2026 AAAI, AISTATS, ICML <span style="font-size:16px;color:SteelBlue;">(_Area Chair_)</span>, UAI, CLeaR, NeurIPS <span style="font-size:16px;color:SteelBlue;">(_Top Area Chair, Workshop Proposal Reviewer_)</span>
-- 2025 AAAI, KDD <span style="font-size:16px;color:SteelBlue;">(_outstanding reviewer_)</span>, ICLR, AISTATS, CLeaR, ICML <span style="font-size:16px;color:SteelBlue;">(_Area Chair_)</span>, NeurIPS <span style="font-size:16px;color:SteelBlue;">(_Top Area Chair_)</span>
-- 2024 NeurIPS <span style="font-size:16px;color:SteelBlue;">(_Area Chair_)</span>, CLeaR, ICML, UAI, JMLR (2x), ECAI, ARR (June), CI4TS at UAI
-
-<details markdown="1">
-<summary style="cursor: pointer; color: #828282;">more…</summary>
-
-- 2023 UAI, NeurIPS <span style="font-size:16px;color:SteelBlue;">(_top reviewer_)</span>, Journal of Causal Inference (JCI), CI4TS at UAI
-- 2022 ICLR  <span style="font-size:16px;color:SteelBlue;">(_highlighted reviewer_)</span>, AAAI, AISTATS, CLeaR, ICML, UAI <span style="font-size:16px;color:SteelBlue;">(_top reviewer_)</span>, JCI, NeurIPS
-- 2021 ICLR, AAAI, AISTATS, UAI, ICML, NeurIPS, JAIR, Why now? workshop at NeurIPS
-- 2020 NeurIPS, UAI, ICML <span style="font-size:16px;color:SteelBlue;">(_top reviewer_)</span>, AAAI, AISTATS, IEEE TPAMI, Journal of Artificial Intelligence (AIJ), JCI, CDML Workshop at NeurIPS
-- 2019 NeurIPS <span style="font-size:16px;color:SteelBlue;">(_Best Reviewer Award_)</span>, WHY conference,
- JMLR, 2017 Causality Workshop at UAI, 2016 ACM CHI, 2014 ACM TIST
-
-</details>
+- **NeurIPS** · Area Chair 2024–2026 (Top Area Chair 2025–2026) · Reviewing 2019–2023 (Best Reviewer Award 2019, Top Reviewer 2023) · Workshop Proposal Reviewer 2026
+- **ICML** · Senior Area Chair 2027 · Area Chair 2025–2026 · Reviewing 2020–2022, 2024 (Top Reviewer 2020)
+- **UAI** · Reviewing 2020–2024, 2026 (Top Reviewer 2022)
+- **AAAI** · Senior Program Committee 2027 · Reviewing 2020–2022, 2025–2026
+- **ICLR** · Area Chair 2027 · Reviewing 2021–2022, 2025 (Highlighted Reviewer 2022)
+- **AISTATS** · Reviewing 2020–2022, 2025–2027
+- **Other conference service** · KDD (Outstanding Reviewer 2025), CLeaR, ECAI, ACM CHI, WHY Symposium, ACL Rolling Review
+- **Journal reviewing** · Journal of Machine Learning Research, Journal of Causal Inference, Journal of Artificial Intelligence Research, Artificial Intelligence, IEEE TPAMI, ACM TIST
 
 
 <!--
