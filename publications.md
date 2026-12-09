@@ -265,7 +265,7 @@ NeurIPS 2025 Workshop: CauScien---Uncovering Causality in Science<br>
 #### 2024
 
 <span class="pub-tag tag-dm">DM</span>
- Toward a Complete Criterion for Value of Information in Insoluble Decision Problems \[[paper](https://openreview.net/pdf?id=0RUzRV05Jn), <a href="/assets/lean/2024-TMLR-voi/TMLRValueOfInformation.lean" aria-label="Lean checks for Toward a Complete Criterion for Value of Information in Insoluble Decision Problems" title="Lean checks and counterexamples for the published VoI paper"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
+ Toward a Complete Criterion for Value of Information in Insoluble Decision Problems \[[paper](https://openreview.net/pdf?id=0RUzRV05Jn), <a href="https://github.com/snu-causality-lab/open-causal-science/blob/8e2a8089d3b019e0561934afa1b6880465e6406a/docs/papers/carey-lee-evans-2024-value-of-information.md" aria-label="Lean checks for Toward a Complete Criterion for Value of Information in Insoluble Decision Problems" title="Lean checks and counterexamples for the published VoI paper"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
 Ryan Carey, **Sanghack Lee**, Robin J. Evans<br>
 Transactions on Machine Learning 2024<br>
 
