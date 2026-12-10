@@ -223,8 +223,8 @@ AAAI 2026<br>
 
 
 <span class="pub-tag tag-ws">ws</span>
-<span class="pub-tag tag-cml">CML</span> Causal Foundation Models Perform Better without Post-treatment Variables (FMSD) [\[poster\]](/assets/2026-ICML-FMSD-causal-foundation-models-poster.pdf)<br>
-A Structural View of Query Misspecification in Causal Foundation Models (SPIGM) [\[poster\]](/assets/2026-ICML-SPIGM-query-misspecification-poster.pdf)<br>
+<span class="pub-tag tag-cml">CML</span> Causal Foundation Models Perform Better without Post-treatment Variables (FMSD) \[[poster](/assets/2026-ICML-FMSD-causal-foundation-models-poster.pdf), <a href="https://github.com/snu-causality-lab/open-causal-science/blob/ff0f5a118304f1da8d7e9e76267cec893f489d3c/docs/papers/ham-et-al-2026-cfm-post-treatment.md" aria-label="Lean checks for Causal Foundation Models Perform Better without Post-treatment Variables (FMSD)" title="Lean proofs and verification scope"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
+A Structural View of Query Misspecification in Causal Foundation Models (SPIGM) \[[poster](/assets/2026-ICML-SPIGM-query-misspecification-poster.pdf), <a href="https://github.com/snu-causality-lab/open-causal-science/blob/ff0f5a118304f1da8d7e9e76267cec893f489d3c/docs/papers/ham-et-al-2026-cfm-query-misspecification.md" aria-label="Lean checks for A Structural View of Query Misspecification in Causal Foundation Models (SPIGM)" title="Lean proofs and verification scope"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
 Junha Ham, Deokgyu Kim, Doeun Kim, Serjin Kim, **Sanghack Lee**\*<br>
 ICML 2026 Workshops<br>
 
