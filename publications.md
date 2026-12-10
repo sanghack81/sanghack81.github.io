@@ -170,7 +170,7 @@ Sangyeon Cho, Minyoung Cho, Jungsoo Kim, Sujeong Oh, **Sanghack Lee**\*<br>
 NeurIPS 2026 <span style="font-size:16px;color:gray;">(to appear)</span> <span style="font-size:16px;color:gray;">(previously, EIML workshop at ICML 2026 [\[poster\]](/assets/2026-ICML-EIML-two-uncertainties-poster.pdf))</span><br>
 
 
-<span class="pub-tag tag-id">ID</span> Event-Time Regression Discontinuity for Biomedical Data: LATT Estimation and Covariate Distribution Tests<br>
+<span class="pub-tag tag-id">ID</span> Event-Time Regression Discontinuity for Biomedical Data: LATT Estimation and Covariate Distribution Tests \[<a href="https://github.com/snu-causality-lab/open-causal-science/blob/43d8412c88cb6e2cd0befe1b16c33a5d4d171d00/docs/papers/choe-et-al-2026-event-time-rd.md" aria-label="Lean checks for Event-Time Regression Discontinuity for Biomedical Data: LATT Estimation and Covariate Distribution Tests" title="Lean proofs and verification scope"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
 Yesong Choe\*, Yeahoon Kwon\*, Minjung Kho, Seunggeun Lee, **Sanghack Lee**\*<br>
 American Journal of Epidemiology 2026<br>
 
@@ -217,7 +217,7 @@ Min Woo Park, **Sanghack Lee**\*<br>
 ICLR 2026<br>
 
 
-<span class="pub-tag tag-cml">CML</span> Mitigating Length Bias in RLHF through a Causal Lens \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38806), [poster](/assets/2026-AAAI-length-bias-poster.pdf)\]<br>
+<span class="pub-tag tag-cml">CML</span> Mitigating Length Bias in RLHF through a Causal Lens \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38806), [poster](/assets/2026-AAAI-length-bias-poster.pdf), <a href="https://github.com/snu-causality-lab/open-causal-science/blob/43d8412c88cb6e2cd0befe1b16c33a5d4d171d00/docs/papers/kim-oh-lee-2026-rlhf-length-bias.md" aria-label="Lean checks for Mitigating Length Bias in RLHF through a Causal Lens" title="Lean proofs and verification scope"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
 Hyeonji Kim, Sujeong Oh, **Sanghack Lee**\*<br>
 AAAI 2026<br>
 
@@ -251,7 +251,7 @@ NeurIPS 2025<br>
 Junhyung Ahn, **Sanghack Lee**\*<br>
 ICDM 2025 (<font color="#e41a1c">Best Paper Award Finalist</font>)<br>
 
-<span class="pub-tag tag-cml">CML</span> PEER pressure: Model-to-Model Regularization for Single Source Domain Generalization [\[paper\]](https://openaccess.thecvf.com/content/CVPR2025/papers/Cho_PEER_Pressure_Model-to-Model_Regularization_for_Single_Source_Domain_Generalization_CVPR_2025_paper.pdf)<br>
+<span class="pub-tag tag-cml">CML</span> PEER pressure: Model-to-Model Regularization for Single Source Domain Generalization \[[paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Cho_PEER_Pressure_Model-to-Model_Regularization_for_Single_Source_Domain_Generalization_CVPR_2025_paper.pdf), <a href="https://github.com/snu-causality-lab/open-causal-science/blob/43d8412c88cb6e2cd0befe1b16c33a5d4d171d00/docs/papers/cho-et-al-2025-peer-pressure.md" aria-label="Lean checks for PEER pressure: Model-to-Model Regularization for Single Source Domain Generalization" title="Lean proofs and verification scope"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
 Dong Kyu Cho, Inwoo Hwang, **Sanghack Lee**\*<br>
 CVPR 2025<br>
 
@@ -290,7 +290,7 @@ ICML 2024 <span style="font-size:16px;color:gray;">(also presented at the Causal
 
 <span class="pub-tag tag-cd">CD</span>
 <span class="pub-tag tag-dm">DM</span>
-Efficient Monte Carlo Tree Search via On-the-Fly State-Conditioned Action Abstraction [\[paper\]](https://openreview.net/pdf?id=UvDsWevxUI)<br>
+Efficient Monte Carlo Tree Search via On-the-Fly State-Conditioned Action Abstraction \[[paper](https://openreview.net/pdf?id=UvDsWevxUI), <a href="https://github.com/snu-causality-lab/open-causal-science/blob/43d8412c88cb6e2cd0befe1b16c33a5d4d171d00/docs/papers/kwak-et-al-2024-state-conditioned-mcts.md" aria-label="Lean checks for Efficient Monte Carlo Tree Search via On-the-Fly State-Conditioned Action Abstraction" title="Lean proofs and verification scope"><img src="/assets/lean-logo-official.svg" alt="" height="12" style="vertical-align: baseline" /></a>\]<br>
 Yunhyeok Kwak\*, Inwoo Hwang\*, Dooyoung Kim, **Sanghack Lee**\*, Byoung-Tak Zhang\*<br>
 UAI 2024, <font color="#e41a1c">Oral</font><br>
 
