@@ -7,7 +7,7 @@ permalink: /publications/
 <p class="publication-corrections-note">
   <strong>Science advances through correction.</strong>
   I use AI-assisted review to revisit my published work and share proposed corrections as they become available.
-  Links marked ✦ lead to unofficial AI-corrected versions, with changes and their review status documented.
+  Links marked ✦ lead to unofficial AI-assisted corrections with documented changes and review status.
   The Lean wordmark links to formalizations of selected results and examples.
   See the <a href="https://github.com/snu-causality-lab/open-causal-science/blob/main/docs/errata.md" style="color: inherit; text-decoration: underline">Open Causal Science index</a> for the sources, assumptions, and proofs.
 </p>
@@ -247,7 +247,7 @@ NeurIPS 2025<br>
 
 
 
-<span class="pub-tag tag-cml">CML</span> On Predicting Post-Click Conversion Rate via Counterfactual Inference \[[paper](https://www.computer.org/csdl/proceedings-article/icdm/2025/959900a011/2eowjjXUamQ), [arXiv](https://arxiv.org/abs/2510.04816)\] <br>
+<span class="pub-tag tag-cml">CML</span> On Predicting Post-Click Conversion Rate via Counterfactual Inference \[[paper](https://www.computer.org/csdl/proceedings-article/icdm/2025/959900a011/2eowjjXUamQ), [arXiv](https://arxiv.org/abs/2510.04816), <a href="/ai-corrected/ESCIM_AI_corrected_2026-12-10.pdf" title="Unofficial AI-corrected version · 2026-12-10 · Author review pending" aria-label="Unofficial AI-corrected version, 2026-12-10; author review pending" style="font-size: 0.85em">✦</a>\] <br>
 Junhyung Ahn, **Sanghack Lee**\*<br>
 ICDM 2025 (<font color="#e41a1c">Best Paper Award Finalist</font>)<br>
 
@@ -333,7 +333,7 @@ Inwoo Hwang, Yunhyeok Kwak, Yeon-Ji Song, Byoung-Tak Zhang\*, **Sanghack Lee**\*
 CLeaR 2023 <br>
 
 <span class="pub-tag tag-ws">ws</span>
-<span class="pub-tag tag-cml">CML</span> Learning to ignore: Single Source Domain Generalization via Oracle Regularization [\[paper\]](https://openreview.net/forum?id=8btzvHmSfU)<br>
+<span class="pub-tag tag-cml">CML</span> Learning to ignore: Single Source Domain Generalization via Oracle Regularization \[[paper](https://openreview.net/forum?id=8btzvHmSfU), <a href="/ai-corrected/LearningToIgnore_erratum_2026-12-10.pdf" title="Unofficial AI-assisted erratum · 2026-12-10 · Author review pending" aria-label="Unofficial AI-assisted erratum, 2026-12-10; author review pending" style="font-size: 0.85em">✦</a>\]<br>
 Dong Kyu Cho, **Sanghack Lee**\*<br>
 Causal Representation Learning Workshop at NeurIPS 2023<br>
 
@@ -405,7 +405,7 @@ NeurIPS 2021, <font color="#e41a1c">Oral</font><br>
 
 
 <span class="pub-tag tag-ws">ws</span>
-<span class="pub-tag tag-cd">CD</span> <span class="pub-tag tag-rel">REL</span> Lifted Representation of Relational Causal Models Revisited: Implications for Reasoning and Structure Learning [\[paper\]](http://dl.acm.org/citation.cfm?id=3020273)<br> **Sanghack Lee** and Vasant Honavar<br> UAI 2015 Workshop on Advances in Causal Inference<br> 
+<span class="pub-tag tag-cd">CD</span> <span class="pub-tag tag-rel">REL</span> Lifted Representation of Relational Causal Models Revisited: Implications for Reasoning and Structure Learning \[[paper](http://dl.acm.org/citation.cfm?id=3020273), <a href="/ai-corrected/LiftedRCM_Revisited_AI_corrected_2026-12-10.pdf" title="Unofficial AI-corrected version · 2026-12-10 · Author review pending" aria-label="Unofficial AI-corrected version, 2026-12-10; author review pending" style="font-size: 0.85em">✦</a>\]<br> **Sanghack Lee** and Vasant Honavar<br> UAI 2015 Workshop on Advances in Causal Inference<br>
 
 
 <span class="pub-tag tag-tr">TR</span>  Transportability from Multiple Environments with Limited Experiments [\[paper\]](https://ftp.cs.ucla.edu/pub/stat_ser/r419.pdf)<br> Elias Bareinboim\*, **Sanghack Lee**\*, Vasant Honavar, and Judea Pearl<br> NeurIPS 2013<br> 
