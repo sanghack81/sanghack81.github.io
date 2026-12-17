@@ -84,7 +84,7 @@ Please email me your resume and transcript if you are interested in solving prob
 
 - **NeurIPS** · Area Chair 2024–2026 (Top Area Chair 2025–2026) · Reviewing 2019–2023 (Best Reviewer Award 2019, Top Reviewer 2023) · Workshop Proposal Reviewer 2026
 - **ICML** · Senior Area Chair 2027 · Area Chair 2025–2026 · Reviewing 2020–2022, 2024 (Top Reviewer 2020)
-- **UAI** · Reviewing 2020–2024, 2026 (Top Reviewer 2022)
+- **UAI** · Area Chair 2027 · Reviewing 2020–2024, 2026 (Top Reviewer 2022)
 - **AAAI** · Senior Program Committee 2027 · Reviewing 2020–2022, 2025–2026
 - **ICLR** · Area Chair 2027 · Reviewing 2021–2022, 2025 (Highlighted Reviewer 2022)
 - **AISTATS** · Reviewing 2020–2022, 2025–2027

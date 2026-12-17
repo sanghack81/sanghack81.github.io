@@ -48,7 +48,6 @@ permalink: /members/
 
 ### Undergraduate Researchers
 - Junha Ham (SNU, Summer 2025~), <span style="font-size:16px;color:gray;">causal foundation models</span>
-- Deokgyu Kim (SNU, Summer 2025~), <span style="font-size:16px;color:gray;">causal foundation models</span>
 - Soobin Kim (U Toronto, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
 - Jusang Yu (SNU, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
 - Seojin Kim (SNU, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
@@ -87,6 +86,7 @@ permalink: /members/
 <summary><h3 style="display: inline-block; cursor: pointer; margin-top: 0; margin-bottom: 0;">Former Undergraduate Researchers</h3></summary>
 
 - [Soheun Yi](https://soheunyi.github.io) (2022--23, CMU Ph.D.)
+- Deokgyu Kim (SNU, Summer 2025--Fall 2026), <span style="font-size:16px;color:gray;">causal foundation models</span>
 - Serjin Kim (SNU, Summer 2025--Summer 2026, → MIT Master of Finance)
 - Jiho Kwak (SNU, Summer 2026)
 - Jiwon Bae (2025, Columbia master)
