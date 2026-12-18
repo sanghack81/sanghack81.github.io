@@ -34,17 +34,17 @@ permalink: /members/
 - [Jung Soo Kim](https://mephistonovel.github.io), <span style="font-size:16px;color:gray;">representation learning and variable selection for causal effect estimation</span>
 - [Taehui Yun](https://tei-yun.github.io/), <span style="font-size:16px;color:gray;">causal deep generative model, causal inference with time-series</span>
 - [Sangyeon Cho](https://csymhph.github.io/), <span style="font-size:16px;color:gray;">uncertainty quantification and sensitivity analysis for causal inference</span>
+- Youngin Jang, <span style="font-size:16px;color:gray;">scalable causal discovery</span>
+- Hyunwoo Kim, <span style="font-size:16px;color:gray;">robust causal effect estimation (off-policy evaluation and sensitivity analysis)</span>
+- Daewon Kim (MS+PhD)
 
 ### Master students
 - [Bogeun Kim](https://bogeun.pages.dev), <span style="font-size:16px;color:gray;">adaptive experiments</span>
-- Youngin Jang, <span style="font-size:16px;color:gray;">scalable causal discovery</span>
-- Hyunwoo Kim, <span style="font-size:16px;color:gray;">robust causal effect estimation (off-policy evaluation and sensitivity analysis)</span>
 - Gyeongchan Han, <span style="font-size:16px;color:gray;">adaptive experiments</span>
 - [Juyong Sung](https://www.linkedin.com/in/juyong-sung-9a60b0226/) <span style="font-size:16px;color:gray;">(on leave — internship)</span>
 - Woonggi Yoon, <span style="font-size:16px;color:gray;">causal decision making</span>
-- DoEun Kim (Spring 2027~), <span style="font-size:16px;color:gray;">causal foundation models</span>
-- Sunghyun Yoo (Spring 2027~), <span style="font-size:16px;color:gray;">causal effect estimation under incomplete information</span>
-- Daewon Kim (Spring 2027~)
+- DoEun Kim, <span style="font-size:16px;color:gray;">causal foundation models</span>
+- Sunghyun Yoo, <span style="font-size:16px;color:gray;">causal effect estimation under incomplete information</span>
 
 ### Undergraduate Researchers
 - Soobin Kim (U Toronto, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
