@@ -14,10 +14,11 @@ email_address: sanghack.lee@gmail.com
 linkedin_username: sanghack-lee-65b52a28
 # Navigation menu order
 header_pages:
-  - research.md
-  - publications.md
   - members.md
   - join.md
+  - research.md
+  - publications.md
+  - artifacts.md
 
 # Build settings
 markdown: kramdown
