@@ -4,7 +4,11 @@ layout: default
 <article class="post">
 
   <header class="post-header">
+    {% if page.path == "artifacts.md" %}
+    <h1 class="post-title">{% include artifacts-label.html %}</h1>
+    {% else %}
     <h1 class="post-title">{{ page.title | escape }}</h1>
+    {% endif %}
   </header>
 
   <div class="post-content">

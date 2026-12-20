@@ -24,7 +24,7 @@
             {% if my_page.title %}
             {% unless my_page.exclude %}
             {% if my_page.path == "artifacts.md" %}
-            <a class="page-link-org" href="{{ my_page.url | relative_url }}" aria-label="Artifacts">A<span class="artifacts-muted">rt</span>IFacts</a>
+            <a class="page-link-org" href="{{ my_page.url | relative_url }}" aria-label="Artifacts">{% include artifacts-label.html %}</a>
             {% else %}
             <a class="page-link-org" href="{{ my_page.url | relative_url }}">{{ my_page.title | escape }}</a>
             {% endif %}

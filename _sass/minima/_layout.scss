@@ -49,10 +49,6 @@
     color: $text-color;
     line-height: $base-line-height;
 
-    .artifacts-muted {
-      color: #6b6b6b;
-    }
-
     // Gaps between nav items, but not on the last one
     &:not(:last-child) {
       margin-right: 20px;
