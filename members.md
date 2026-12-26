@@ -50,6 +50,10 @@ permalink: /members/
 - Soobin Kim (U Toronto, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
 - Jusang Yu (SNU, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
 - Seojin Kim (SNU, Summer 2026~), <span style="font-size:16px;color:gray;">practical causal discovery</span>
+- Soeun Lee (SNU)
+- Eunjae Lee (SNU)
+- Dongmin Jeong (SNU)
+- Woochan Oh (SNU)
 
 ### Alumni
 
