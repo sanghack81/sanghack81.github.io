@@ -70,7 +70,7 @@ permalink: /members/
 - Oh Yoon Kwon (master 2025, <em>LG CNS</em>)
 - Jihae Chung (master 2025, <em>KAI</em>)
 - Hyeonji Kim <span style="font-size:14px;color:#7c3aed;">✦ ’24</span> (master 2025, <em>LG CNS</em>)
-- Jin A Choi (master 2025, <em>Korea Basic Science Institute (KBSI)</em>)
+- Jin A Choi (master 2025, <em>Korea Basic Science Institute</em>)
 - Taehan Kim (master 2025, <em>National Police Agency</em>)
 - Heejin Choi (master 2025, <em>SK Hynix</em>)
 - Soungmin Park (master 2025, <em>LG CNS</em>)
